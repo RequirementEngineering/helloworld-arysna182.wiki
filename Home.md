@@ -1,0 +1,34 @@
+Welcome to the helloworld-arysna182 wiki!
+
+             PROCESS --BPM --Oriented for business process 
+                                   | 
+                               **Framework**= activies --structure 
+                                     |
+                          organized and disciplined ----Phases in order
+                                     | 
+ in SE models we have the WaterFall that help us to maping the process we want it
+   in waterfall we have phases and that phases are: 
+-requirements, 
+-desing,
+-implementation, 
+-testing,
+-Maintence.
+
+how is the process to collect data..
+
+**ELICITATION**.- more clear it´s 
+
+Principles .-  is set about rules
+1.-Make Quality Number
+2.-High-quality software is possible
+3.-Give products of customers early
+4.-use an appropiate software process
+5.-minimize intellectual distance
+6.-inspect Code
+7.-People are the key of sucess
+
+requirements = specifications 
+Quality.-The more closely a software product meets its specified requirements, and those requirements meet the wants and needs.
+
+Defects : its any deviation in the process 
+can be introduced at any stage in the development process, a major goal of software engineering is identifying and remoning as many defects as possible.
