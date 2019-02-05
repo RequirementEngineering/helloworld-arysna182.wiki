@@ -12,13 +12,13 @@ Welcome to the helloworld-arysna182 wiki!
 -desing,
 -implementation, 
 -testing,
--Maintence.
+-Maintenance.
 
 how is the process to collect data..
 
-**ELICITATION**.- more clear it´s 
+**ELICITATION**.- more clear it´s a interview with the client
 
-Principles .-  is set about rules
+Principles .-  is a set of rules
 1.-Make Quality Number
 2.-High-quality software is possible
 3.-Give products of customers early
@@ -32,3 +32,9 @@ Quality.-The more closely a software product meets its specified requirements, a
 
 Defects : its any deviation in the process 
 can be introduced at any stage in the development process, a major goal of software engineering is identifying and remoning as many defects as possible.
+
+artefacts.- any thing that you get from the product
+Development team 
+
+Verification.-am i building the product right?
+validation.- am i building the right product?
