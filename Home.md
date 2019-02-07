@@ -33,7 +33,7 @@ Quality.-The more closely a software product meets its specified requirements, a
 Defects : its any deviation in the process 
 can be introduced at any stage in the development process, a major goal of software engineering is identifying and remoning as many defects as possible.
 
-artefacts.- any thing that you get from the product
+artefacts.- is everything that you get from the product
 Development team 
 
 Verification.-am i building the product right?
