@@ -4,3 +4,4 @@ Entreprise Architecture
 Framework = Structre = Rules 
 
 EA = Software + Business + Technology
+
