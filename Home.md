@@ -16,7 +16,7 @@ Welcome to the helloworld-arysna182 wiki!
 
 how is the process to collect data..
 
-**ELICITATION**.- more clear it´s a interview with the client
+**ELICITATION**.- more clear it´s a interview with the client to know the requirements
 
 Principles .-  is a set of rules
 1.-Make Quality Number
