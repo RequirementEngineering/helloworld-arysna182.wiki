@@ -17,3 +17,14 @@ High abstract requirements, from the user perspective they don't know what they 
 
 more precise detailed of what they system should do, it's have to be more clean in the moment to solve the customers problem.
 
+Functional.- Describe the system should do.
+Non-functional.-it's the part when the customers doesn't see what the system do
+
+Requirements imprecision
+
+Problems arise when there are a ambiguous requirements and we dont know what exactly we want. make us the big problem of the software, doesn't have quality or the product it's not complete.
+
+#NON-functional requirements implementation
+
+
+
