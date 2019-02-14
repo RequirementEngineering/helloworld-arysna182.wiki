@@ -20,11 +20,17 @@ how is the process to collect data..
 
 Principles .-  is a set of rules
 1.-Make Quality Number
+
 2.-High-quality software is possible
+
 3.-Give products of customers early
+
 4.-use an appropiate software process
+
 5.-minimize intellectual distance
+
 6.-inspect Code
+
 7.-People are the key of sucess
 
 requirements = specifications 
