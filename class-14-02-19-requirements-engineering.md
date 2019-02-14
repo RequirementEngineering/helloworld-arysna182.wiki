@@ -4,11 +4,12 @@ Stakeholder.-
 Systematic.- done or acting according to a fixed plan or system methodical.
 
 ## Types of requirements
-#user- 
+#User(Bussness Analyst)
 
-High abstract requirements
+High abstract requirements, from the user perspective they don't know what they wants exactly
 
 
-#System
+#System(Developer team)
 
-more precise detailed of what they system should do
+more precise detailed of what they system should do, it's have to be more clean in the moment to solve the customers problem.
+
