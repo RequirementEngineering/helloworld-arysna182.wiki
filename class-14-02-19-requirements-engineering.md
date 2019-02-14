@@ -2,6 +2,9 @@ Stakeholder.-
      direct/impact directly
      indirect/need to know what is going on with the system or project(not directly affected).
 Systematic.- done or acting according to a fixed plan or system methodical.
+Verification.-am i building the product right?
+
+Validation.- am i building the right product?
 
 ## Types of requirements
 #User(Bussness Analyst)
