@@ -52,3 +52,60 @@ CRUD
 * Read
 * Update
 * Delete
+
+### Interviewing 
+## Types of interview 
+* closed interviews are based on pre-determined list of questions
+* Open in this step you speak with the stakeholder and ask more than the usual
+
+interviewing problems
+the main problems of here are not good for understanding domain requirements 
+Domain requirements
+-Glossary
+## Ethnography 
+you analysing how the people actually work in the environment.
+doesn't work with new ideas.
+
+## Focused ethnography 
+combines ethnography with prototyping 
+
+## Software engineering
+* waterfall
+* spiral
+* agile
+
+Stories and Scenarios
+
+
+Requirements specification 
+the process of writing down the user and system requirements in  a requirements document.
+* User.- requirements have to be understandable by end-users and customers who do not have a technical background
+* System.- requirements are more detailed requirements and may include more technical information.
+
+## ways of writing a system requirements specification
+* Natural language
+* Structured natural languages
+* Design description languages
+* Graphical notations
+* Mathematical specifications (Automatas)
+
+## Requirements and design
+first the requirements and design are inseparable.
+should state what the system should do and the design should describe how it does this.
+
+##Guidelines for writing requirements 
+use text highlighting to identify key parts of the requirement
+(Jargon) technical way of talk.
+
+##Problems with natural language
+## Lack of clarity
+* precision is difficult without making the document difficult to read.
+## Requirements confusion
+* functional and non-functional requirements tend to be mixed-up.
+## Requirements amalgamation
+* several different requirements may be expressed together.
+
+### Use Cases
+
+
+
