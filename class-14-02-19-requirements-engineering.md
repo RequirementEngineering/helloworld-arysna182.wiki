@@ -69,13 +69,7 @@ doesn't work with new ideas.
 ## Focused ethnography 
 combines ethnography with prototyping 
 
-## Software engineering
-* waterfall
-* spiral
-* agile
-
 Stories and Scenarios
-
 
 Requirements specification 
 the process of writing down the user and system requirements in  a requirements document.
@@ -105,7 +99,11 @@ use text highlighting to identify key parts of the requirement
 ## Requirements amalgamation
 * several different requirements may be expressed together.
 
-### Use Cases
-
+### User Cases
+-Waterfall
+-Spiral
+take more longer project! SRS 
+### USER Stories
+-Agile Requirements constantly changes!#
 
 
