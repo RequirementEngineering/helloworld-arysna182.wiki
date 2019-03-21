@@ -41,3 +41,13 @@ based on software reuse where systems are integrated from existing components or
 But what is cost???
 it is a term that refers to non-development
 
+
+## Benefits of prototyping
+* Improved system usability
+* A closer match to users' real needs
+* improved design quality
+* improved maintainability
+* reduced development effort
+
+
+
