@@ -1,4 +1,4 @@
-Welcome to the helloworld-arysna182 wiki!
+Deployment Specialist.- persona que se encarga de integrar cada actividad y asi poder "lanzar" "Integrar" hacia un dispositivo  
 
              PROCESS --BPM --Oriented for business process 
                                    | 
